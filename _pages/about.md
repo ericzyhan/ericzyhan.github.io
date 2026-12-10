@@ -24,9 +24,9 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi! I'm a Ph.D. candidate at [Stony Brook University](https://www.stonybrook.edu/commcms/ams/) and a graduate research fellow at the [AFRL](https://www.afrl.af.mil/) studying computational applied mathematics.
+Hi! I'm a Ph.D. candidate at [Stony Brook University](https://www.stonybrook.edu/commcms/ams/) and a graduate research fellow at the [AFRL](https://www.afrl.af.mil/) studying computational applied mathematics. I got my undergrad degree in math at [Boston University](https://www.bu.edu/math/), where I was lucky to be mentored by [Gabriel Ocker](https://math.bu.edu/people/gkocker/) and [Caitlin Lienkaemper](https://lienkaemper.github.io/).
 
-Broadly, my research focuses on network dynamics, high-performance numerical methods, and mathematical imaging. Currently, I'm working with Marco Gamarra at the AFRL on distributed networks and graph curvature. I'm also working with [Caitlin Lienkaemper](https://lienkaemper.github.io/) on random [CTLNs](https://doi.org/10.1016/j.aam.2023.102652).
+Broadly, my research focuses on network dynamics, high-performance numerical methods, and spectral analysis. Currently, I'm working with Marco Gamarra at the AFRL on distributed networks and graph curvature. I'm also working with Caitlin Lienkaemper on random [CTLNs](https://doi.org/10.1016/j.aam.2023.102652). My direct advisor is [Xiangmin Jiao](https://www.ams.stonybrook.edu/~jiao/).
 
 I like to work on pure structural concepts as applied to evolving physical systems. I'm particularly fascinated by the connection between spectral quantities, large networks, and fast numerical updates to serve those purposes.
 
