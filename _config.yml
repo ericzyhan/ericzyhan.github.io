@@ -61,9 +61,9 @@ max_width: 930px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
+serve_schema_org: true # Include Schema.org in the HTML head
+og_image: https://ericzyhan.github.io/assets/img/og_preview.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -188,6 +188,8 @@ exclude:
   - _pages/about_einstein.md
   - _pages/books.md
   - _pages/people.md
+  - _pages/profiles.md
+  - _pages/repositories.md
   - _pages/dropdown.md
   - purgecss.config.js
   - README.md
@@ -265,8 +267,8 @@ display_categories: ["research-notes", "diary"] # these categories will be displ
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  last_name: [Han]
+  first_name: [Eric, E.]
 
   style: apa
   locale: en
