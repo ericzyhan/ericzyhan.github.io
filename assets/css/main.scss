@@ -5,12 +5,14 @@
 
 // Dimensions
 $max-content-width: {{ site.max_width }};
+$post-max-width: {{ site.post_max_width | default: site.max_width }};
 
 @import
   "variables",
   "themes",
   "layout",
   "base",
+  "custom",
   "distill",
   "cv",
   "tabs",

@@ -1,0 +1,50 @@
+/*******************************************************************************
+ * Site customizations (kept separate from the theme's own styles)
+ ******************************************************************************/
+
+// Blog posts get a wider column than the rest of the site.
+// The width is set by `post_max_width` in _config.yml.
+body.post-page .container {
+  max-width: $post-max-width;
+}
+
+// Figures that text wraps around (see _includes/wrap_figure.liquid)
+.wrap-figure {
+  display: block;
+  float: right;
+  width: 40%;
+  margin: 0.35rem 0 0.75rem 1.5rem;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .caption {
+    display: block;
+    margin: 0.5rem 0 0;
+    font-size: 0.8rem;
+    line-height: 1.35;
+  }
+}
+
+.wrap-figure-left {
+  float: left;
+  margin: 0.35rem 1.5rem 0.75rem 0;
+}
+
+// Keep a wrapped figure inside its own paragraph so it never spills into the next one
+p:has(> .wrap-figure) {
+  display: flow-root;
+}
+
+// On phones there's no room to wrap: show the figure full width above the text
+@media (max-width: 575.98px) {
+  .wrap-figure,
+  .wrap-figure-left {
+    float: none;
+    width: 100% !important;
+    margin: 0.5rem 0 1rem;
+  }
+}

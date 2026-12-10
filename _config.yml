@@ -53,6 +53,7 @@ bib_search: true
 
 # Dimensions
 max_width: 930px
+post_max_width: 1080px # wider column for blog posts only (see _sass/_custom.scss)
 
 # TODO: add layout settings (single page vs. multi-page)
 

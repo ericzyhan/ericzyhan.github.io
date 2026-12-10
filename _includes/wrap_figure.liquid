@@ -1,0 +1,14 @@
+{%- comment -%}
+  A figure that text wraps around, like a figure in a paper. Put it inside a
+  paragraph (or list item), on the same line, right after the opening words:
+
+    **bold lead-in.** {% include wrap_figure.liquid path="/assets/img/pic.png" alt="what it shows" caption="caption text" %}rest of the paragraph...
+
+  On desktop it floats beside the paragraph. On phones it shows full width just
+  below the opening words (so a list number stays next to its text).
+
+  Optional: side="left" (default right), width="35%" (default 40%).
+  Output is a single line of span-level HTML so it stays inside the paragraph.
+{%- endcomment -%}
+{%- assign side = include.side | default: 'right' -%}
+<span class="wrap-figure wrap-figure-{{ side }}"{% if include.width %} style="width: {{ include.width }};"{% endif %}><img src="{{ include.path | relative_url }}" alt="{{ include.alt | escape }}" class="img-fluid rounded z-depth-1" loading="lazy">{% if include.caption %}<span class="caption">{{ include.caption }}</span>{% endif %}</span>
